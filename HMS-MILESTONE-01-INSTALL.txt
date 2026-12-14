@@ -1,0 +1,36 @@
+HMS MILESTONE 01 — WORKSPACE SHELL + LOCAL DEMO PATIENT DIRECTORY
+
+Target project:
+C:\Users\n3mov\Videos\hms-saas
+
+INSTALL:
+1. Stop the current Next.js dev server with Ctrl+C.
+2. Extract this ZIP directly into the project root:
+   C:\Users\n3mov\Videos\hms-saas
+3. Allow Windows to merge folders. This milestone adds new files under:
+   app\hms\
+   components\hms\
+4. Start the app:
+   pnpm exec next dev --port 3002
+5. Open:
+   http://localhost:3002/hms
+
+WHAT THIS MILESTONE ADDS:
+- New HMS workspace route at /hms.
+- Sidebar navigation and responsive app shell.
+- Dashboard with illustrative operational metrics and demo activity.
+- Patient directory with search.
+- Add-patient form saved to browser localStorage.
+- CSV export for the currently visible patient list.
+- Initial scaffold pages for appointments, doctors, consultations, prescriptions,
+  laboratory, pharmacy, billing, reports and settings.
+
+LOCAL-FIRST NOTES:
+- Does not connect to PostgreSQL, Neon, Better Auth, Stripe, Razorpay or WhatsApp.
+- Does not call the starter's server actions or database layer.
+- All displayed data is illustrative demo data.
+- Patient records created on the Patients page are stored in this browser's localStorage.
+- Do not enter real patient or health information into this demo.
+
+The existing starter routes are intentionally not overwritten. The HMS workspace
+is isolated at /hms for this first milestone.

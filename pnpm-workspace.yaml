@@ -5,3 +5,5 @@ allowBuilds:
   unrs-resolver: true
   msw: false
   esbuild: true
+  '@prisma/client': set this to true or false
+  better-sqlite3: set this to true or false
