@@ -41,3 +41,7 @@ LAUNCH_CHECKLIST.md
 
 # improve-animations plans
 /plans/
+
+# Local environment secrets
+.env.local
+.env.*.local
